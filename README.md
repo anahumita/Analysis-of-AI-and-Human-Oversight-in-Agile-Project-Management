@@ -22,4 +22,21 @@ practitioner survey:
 - **Survey**: structured questionnaire of agile practitioners, examining trust, 
   explainability, and governance attitudes toward AI-assisted project management.
 
-**Tech stack:** Python · Jupyter Notebook · pandas · scikit-learn · Power BI
+
+  ## How to Run This Project
+
+Run the notebooks in this order, each one top to bottom:
+
+1. `jira_data_preparation.ipynb` — start here, cleans the data
+2. `jira_modeling.ipynb` — trains and compares models
+3. `jira_cross_validation.ipynb` — validates the results
+4. `user_story_data_preparation.ipynb` — cleans the second dataset
+5. `user_story_analysis_part2.ipynb` — clustering and analysis
+6. `user_story_anomaly_detection.ipynb` — flags unusual sprints
+
+**Setup:**
+```bash
+pip install pandas numpy matplotlib scikit-learn jupyter
+```
+
+Later notebooks depend on files saved by earlier ones, so don't skip steps.book · pandas · scikit-learn · Power BI
